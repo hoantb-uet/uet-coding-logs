@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ibep82j8\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-suol_c_j\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-cfnq0g0m\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ty_6pen3\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-2baubn0u\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined

@@ -1,0 +1,75 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-8cdqydjj\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-zoygq96y\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-a75yt7_h\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-s_diuu2i\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-3nz6jj8i\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ja6uiynd\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-bkyc6hl6\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-az3xiyd6\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-8lnccd01\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-n2ja2qzf\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-tgi7g20t\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-e_t9xfmy\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-jrbvgwhh\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-8cifz_1j\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-gzjw8uti\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?

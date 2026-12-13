@@ -1,0 +1,144 @@
+=== #1 ===
+ACDLORT
+R
+6
+color
+ratatat
+rat
+told
+bee
+cartload
+=== #2 ===
+acdlort
+r
+3
+Card
+CORAL
+Tractor
+=== #3 ===
+ABCDEFG
+A
+5
+aaaa
+abcdefg
+abcdefgh
+abc
+bbbb
+=== #4 ===
+ABCDEFG
+A
+3
+aaabbbc
+badge
+cafe
+=== #5 ===
+ACDLORT
+R
+1
+TORR
+=== #6 ===
+ACDLORT
+R
+6
+color
+ratatat
+rat
+told
+bee
+cartload
+=== #7 ===
+acdlort
+r
+3
+Card
+CORAL
+Tractor
+=== #8 ===
+ABCDEFG
+A
+5
+aaaa
+abcdefg
+abcdefgh
+abc
+bbbb
+=== #9 ===
+ABCDEFG
+A
+3
+aaabbbc
+badge
+cafe
+=== #10 ===
+ACDLORT
+R
+1
+TORR
+=== #11 ===
+1 2 3 4
+=== #12 ===
+0 0 0
+=== #13 ===
+-1 1 -1 1
+=== #14 ===
+5
+=== #15 ===
+10 -5 10
+=== #16 ===
+1 2 3 4
+=== #17 ===
+0 0 0
+=== #18 ===
+-1 1 -1 1
+=== #19 ===
+5
+=== #20 ===
+10 -5 10
+=== #21 ===
+a:1 b:2 a:3
+=== #22 ===
+x:10 y:20 z:30
+=== #23 ===
+id:1 id:2 id:1
+=== #24 ===
+k:v
+=== #25 ===
+name:Alice name:Bob age:20
+=== #26 ===
+ACDLORT
+R
+6
+color
+ratatat
+rat
+told
+bee
+cartload
+=== #27 ===
+acdlort
+r
+3
+Card
+CORAL
+Tractor
+=== #28 ===
+ABCDEFG
+A
+5
+aaaa
+abcdefg
+abcdefgh
+abc
+bbbb
+=== #29 ===
+ABCDEFG
+A
+3
+aaabbbc
+badge
+cafe
+=== #30 ===
+ACDLORT
+R
+1
+TORR

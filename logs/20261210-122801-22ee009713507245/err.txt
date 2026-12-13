@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-o03g87cl\main.py", line 1, in <module>
+    rf
+NameError: name 'rf' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-_9ylvg7h\main.py", line 1, in <module>
+    rf
+NameError: name 'rf' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-uqna80fd\main.py", line 1, in <module>
+    rf
+NameError: name 'rf' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-kk_f7cro\main.py", line 1, in <module>
+    rf
+NameError: name 'rf' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-z60q40yv\main.py", line 1, in <module>
+    rf
+NameError: name 'rf' is not defined

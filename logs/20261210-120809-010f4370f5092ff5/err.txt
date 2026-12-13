@@ -1,0 +1,6 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-vgnkga9p\main.py", line 6, in <module>
+    s.append(x,y)
+    ~~~~~~~~^^^^^
+TypeError: list.append() takes exactly one argument (2 given)

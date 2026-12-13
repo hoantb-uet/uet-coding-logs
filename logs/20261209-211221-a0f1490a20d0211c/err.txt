@@ -1,0 +1,100 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-asij97zg\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-xeny_vca\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-v6o75al8\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-646aogdf\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-184_ixvt\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-tnz00h6t\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-qfywopkf\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-srtq6l86\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ycm1xcjt\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-4mkqtof5\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-sb7l8do1\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-7b7t_qhd\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-how3e23z\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-sdvwqb3v\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-g18rxf9f\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-ygh3qqia\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-5v5a1ncb\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-vmwrd4hi\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-a4us2fu9\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-nbm0yw10\main.py", line 1, in <module>
+    s
+NameError: name 's' is not defined

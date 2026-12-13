@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-gffpyyaf\main.py", line 3
+    for str(x),str(y) in n:
+        ^^^^^^
+SyntaxError: cannot assign to function call
+=== #2 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-maginvdr\main.py", line 3
+    for str(x),str(y) in n:
+        ^^^^^^
+SyntaxError: cannot assign to function call
+=== #3 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-fwr9uxwa\main.py", line 3
+    for str(x),str(y) in n:
+        ^^^^^^
+SyntaxError: cannot assign to function call
+=== #4 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-k31eiy8c\main.py", line 3
+    for str(x),str(y) in n:
+        ^^^^^^
+SyntaxError: cannot assign to function call
+=== #5 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-7h_5t41w\main.py", line 3
+    for str(x),str(y) in n:
+        ^^^^^^
+SyntaxError: cannot assign to function call

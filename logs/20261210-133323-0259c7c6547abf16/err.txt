@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-zh7fg5ns\main.py", line 2
+    distance=1 + abs(len(x)
+                    ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-y6l0grbv\main.py", line 2
+    distance=1 + abs(len(x)
+                    ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-2ws238wh\main.py", line 2
+    distance=1 + abs(len(x)
+                    ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-9dmfqq45\main.py", line 2
+    distance=1 + abs(len(x)
+                    ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-9ldq14bk\main.py", line 2
+    distance=1 + abs(len(x)
+                    ^
+SyntaxError: '(' was never closed

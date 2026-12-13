@@ -1,0 +1,6 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-x4g6eg6h\main.py", line 6, in <module>
+    s.append(x,y)
+    ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?

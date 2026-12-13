@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-by48m8uf\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-htc3_5gd\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-rvnt2t6h\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-2gssbfaz\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-n84hvrp4\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-1o7x85p3\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-2ko92o1t\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-7eryzah6\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-k8oc3mk3\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-de0zusjl\main.py", line 3, in <module>
+    for x,y in n:
+        ^^^
+TypeError: cannot unpack non-iterable int object

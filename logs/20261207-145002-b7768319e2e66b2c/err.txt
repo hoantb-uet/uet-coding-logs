@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-yugcaa2r\main.py", line 4
+    if i!=:
+          ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-q61p1lzh\main.py", line 4
+    if i!=:
+          ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-md1d6y3o\main.py", line 4
+    if i!=:
+          ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-15dn4cze\main.py", line 4
+    if i!=:
+          ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ASUS\AppData\Local\Temp\py-run-xucorgen\main.py", line 4
+    if i!=:
+          ^
+SyntaxError: invalid syntax
